@@ -1,0 +1,139 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial;
+    -fx-background-color: #f7f7f8; /* muy suave blanco-gris de fondo */
+}
+
+.sidebar {
+    -fx-background-color: white;
+    -fx-padding: 18;
+    -fx-spacing: 12;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 6, 0.0, 0, 2);
+    -fx-pref-width: 250;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.sidebar .menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 12 8 12;
+    -fx-background-radius: 8;
+}
+.sidebar .menu-button:hover {
+    -fx-background-color: rgba(255,165,89,0.08);
+}
+.sidebar .menu-button:focused {
+    -fx-outline: none;
+}
+
+.center-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-spacing: 12;
+    -fx-max-width: 920px;
+    -fx-min-width: 600px;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0.0, 0, 4);
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-padding: 14;
+    -fx-spacing: 8;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 6, 0.0, 0, 2);
+}
+
+.title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #333333;
+}
+
+.section-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #666666;
+    -fx-padding: 0 0 6 0;
+}
+
+.btn-primary {
+    -fx-background-color: linear-gradient(#FFA559, #FF9136);
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(#FFB077, #FF9A4A);
+}
+
+.btn-secondary {
+    -fx-background-color: transparent;
+    -fx-border-color: #E6E6E6;
+    -fx-text-fill: #333333;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 6 12 6 12;
+}
+
+.text-input, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #E6E6E6;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 8 6 8;
+    -fx-pref-height: 32px;
+}
+
+.value-label {
+    -fx-font-weight: 700;
+    -fx-text-fill: #333333;
+}
+
+.list-view {
+    -fx-border-color: #eee;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.muted {
+    -fx-text-fill: #8b8b8b;
+    -fx-font-size: 12px;
+}
+
+.center-wrapper {
+    -fx-alignment: CENTER;
+    -fx-padding: 18;
+}
+
+.footer-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #999999;
+}
+
+.hbox-spaced > * {
+    -fx-margin: 6;
+}
+
+.list-cell {
+    -fx-padding: 8 10 8 10;
+}
+
+.custom-alert .header-panel {
+    -fx-background-color: #FFA559;
+    -fx-text-fill: white;
+}
+
+.combo-box .cell {
+    -fx-wrap-text: true;
+}
+.combo-box-base .text {
+    -fx-text-overrun: clip;
+}

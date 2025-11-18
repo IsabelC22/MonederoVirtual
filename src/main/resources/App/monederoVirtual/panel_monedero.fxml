@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.MonederoController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="12" styleClass="center-card">
+
+        <Label text="Gestión de monederos" styleClass="title"/>
+
+        <Separator/>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Nombre:"/>
+            <TextField fx:id="tfNombre" prefWidth="240" styleClass="text-input"/>
+            <Label text="Tipo:"/>
+            <ComboBox fx:id="cbTipo" prefWidth="160" styleClass="combo-box"/>
+            <Button text="Crear monedero" onAction="#onCrearMonedero" styleClass="btn-primary"/>
+        </HBox>
+
+        <Label text="Monederos" styleClass="section-label"/>
+        <Label fx:id="lblRetiroCargo" text="Cargo por retiro: ---" style="-fx-text-fill: darkgreen;"/>
+
+        <ListView fx:id="lvMonederos" prefHeight="150" styleClass="list-view"/>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Monto:"/>
+            <TextField fx:id="tfMonto" prefWidth="140" styleClass="text-input"/>
+            <Button fx:id="btnDepositar" text="Depositar" onAction="#onDepositar" styleClass="btn-primary"/>
+            <Button fx:id="btnRetirar" text="Retirar" onAction="#onRetirar" styleClass="btn-secondary"/>
+        </HBox>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Fecha ejecución (depósito):"/>
+            <DatePicker fx:id="dpFechaEjecucion" styleClass="date-picker"/>
+            <Label text="Frecuencia:"/>
+            <ComboBox fx:id="cbFrecuenciaDeposit" prefWidth="140" styleClass="combo-box"/>
+            <Label text="(si vacío -> inmediato)" styleClass="muted"/>
+        </HBox>
+
+    </VBox>
+
+</StackPane>

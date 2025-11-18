@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.LoginController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="12" styleClass="center-card">
+        <Label text="Iniciar sesión" styleClass="title"/>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Cédula"/>
+            <TextField fx:id="tfCedula" prefWidth="220" styleClass="text-input"/>
+        </HBox>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Contraseña"/>
+            <PasswordField fx:id="pfPassword" prefWidth="220" styleClass="text-input"/>
+        </HBox>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Button fx:id="btnEntrar" text="Entrar" onAction="#onEntrar" styleClass="btn-primary"/>
+        </HBox>
+    </VBox>
+
+</StackPane>

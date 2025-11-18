@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controller.MainController"
+            fx:id="rootPane"
+            stylesheets="@styles.css">
+
+    <left>
+        <VBox fx:id="sidebar" spacing="12" styleClass="sidebar">
+            <Button fx:id="btnClientes" text="Clientes" onAction="#onClientes" styleClass="menu-button"/>
+            <Button fx:id="btnTransacciones" text="Transacciones" onAction="#onTransacciones" styleClass="menu-button"/>
+            <Button fx:id="btnBeneficios" text="Beneficios" onAction="#onBeneficios" styleClass="menu-button"/>
+            <Button fx:id="btnMonederos" text="Monederos" onAction="#onMonederos" styleClass="menu-button"/>
+            <Button fx:id="btnPerfil" text="Perfil" onAction="#onPerfil" styleClass="menu-button"/>
+
+            <HBox spacing="8" style="-fx-padding:8 0 0 0;">
+                <Button fx:id="btnLogin" text="Iniciar sesión" onAction="#onLogin" styleClass="btn-primary"/>
+                <Button fx:id="btnLogout" text="Cerrar sesión" onAction="#onLogout" styleClass="btn-secondary"/>
+            </HBox>
+
+            <Label fx:id="lblSesion" text="Sesión: Ninguna" styleClass="muted"/>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="centerPane" style="-fx-padding:20;" >
+            <!-- El contenido dinámico (panels) se añadirá DENTRO de un card (center-card) para centrarlo -->
+        </StackPane>
+    </center>
+
+</BorderPane>

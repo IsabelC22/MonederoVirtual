@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.ClienteController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="12" styleClass="center-card">
+
+        <Label text="Registrar Cliente" styleClass="title"/>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Nombre"/>
+            <TextField fx:id="tfNombre" prefWidth="220" styleClass="text-input"/>
+            <Label text="Cédula"/>
+            <TextField fx:id="tfCedula" prefWidth="160" styleClass="text-input"/>
+        </HBox>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Correo"/>
+            <TextField fx:id="tfCorreo" prefWidth="220" styleClass="text-input"/>
+            <Label text="Teléfono"/>
+            <TextField fx:id="tfTelefono" prefWidth="160" styleClass="text-input"/>
+        </HBox>
+
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <Label text="Contraseña"/>
+            <PasswordField fx:id="pfPassword" prefWidth="200" styleClass="text-input"/>
+            <Button text="Registrar" onAction="#onRegistrar" styleClass="btn-primary"/>
+        </HBox>
+
+        <Separator/>
+
+        <Label text="Clientes registrados" styleClass="section-label"/>
+        <ListView fx:id="lvClientes" prefHeight="220" styleClass="list-view"/>
+
+    </VBox>
+
+</StackPane>

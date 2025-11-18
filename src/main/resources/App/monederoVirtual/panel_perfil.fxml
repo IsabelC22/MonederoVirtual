@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.PerfilController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="12" styleClass="center-card">
+
+        <Label text="Información del Cliente" styleClass="title"/>
+
+        <GridPane hgap="12" vgap="10">
+            <Label text="Nombre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label fx:id="lblNombre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Cédula:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="lblCedula" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Correo:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Label fx:id="lblCorreo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Teléfono:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <Label fx:id="lblTelefono" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Rango:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <Label fx:id="lblRango" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Label text="Puntos acumulados:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <Label fx:id="lblPuntos" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+            <Label text="Beneficio activo:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+            <Label fx:id="lblBeneficioActivo" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding:10 0 0 0;">
+            <Button fx:id="btnGenerarReporte" text="Generar reporte de gastos" onAction="#onGenerarReporte" styleClass="btn-primary"/>
+        </HBox>
+
+    </VBox>
+
+</StackPane>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.BeneficioController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="12" styleClass="center-card">
+
+        <HBox spacing="20" alignment="CENTER_LEFT">
+            <VBox>
+                <Label text="Puntos actuales:"/>
+                <Label fx:id="lblPuntos" text="0" styleClass="value-label"/>
+            </VBox>
+            <VBox>
+                <Label text="Rango:"/>
+                <Label fx:id="lblRango" text="BRONCE" styleClass="value-label"/>
+            </VBox>
+            <VBox>
+                <Label text="Beneficio activo:"/>
+                <Label fx:id="lblBeneficioActivo" text="Ninguno" styleClass="muted"/>
+            </VBox>
+        </HBox>
+
+        <Separator/>
+
+        <HBox spacing="24" alignment="TOP_LEFT">
+            <VBox spacing="8" prefWidth="520">
+                <Label text="Beneficios disponibles" styleClass="section-label"/>
+                <ListView fx:id="lvBeneficios" prefHeight="260" styleClass="list-view"/>
+            </VBox>
+
+            <VBox spacing="12" alignment="TOP_CENTER">
+                <Button fx:id="btnCanjear" text="Canjear beneficio" prefWidth="160" onAction="#onCanjear" styleClass="btn-primary"/>
+            </VBox>
+        </HBox>
+
+    </VBox>
+
+</StackPane>

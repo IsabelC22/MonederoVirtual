@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="Controller.TransaccionController"
+           styleClass="center-wrapper">
+
+    <VBox spacing="14" styleClass="center-card">
+
+        <Label text="Transferencias entre tus monederos" styleClass="title"/>
+
+        <VBox spacing="10" styleClass="card">
+            <Label text="Transferencia entre tus monederos" styleClass="section-label"/>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+
+                <Label text="Origen:"/>
+                <ComboBox fx:id="cbMonOrigen"
+                          styleClass="combo-box"
+                          minWidth="200"
+                          HBox.hgrow="ALWAYS"/>
+
+                <Label text="Destino:"/>
+                <ComboBox fx:id="cbMonDestino"
+                          styleClass="combo-box"
+                          minWidth="200"
+                          HBox.hgrow="ALWAYS"/>
+
+                <Label text="Monto:"/>
+                <TextField fx:id="tfMonto"
+                           styleClass="text-input"
+                           minWidth="130"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Transferir"
+                        onAction="#onTransferirPropia"
+                        styleClass="btn-primary"/>
+
+                <Button text="Programar"
+                        onAction="#onTransferirPropiaProgramada"
+                        styleClass="btn-secondary"/>
+            </HBox>
+        </VBox>
+
+        <!-- Transferencia a otros clientes -->
+        <VBox spacing="10" styleClass="card">
+            <Label text="Transferencias a otros clientes" styleClass="section-label"/>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+
+                <Label text="Tu monedero:"/>
+                <ComboBox fx:id="cbMonOrigenTerceros"
+                          styleClass="combo-box"
+                          minWidth="180"
+                          HBox.hgrow="ALWAYS"/>
+
+                <Label text="Cliente destino:"/>
+                <ComboBox fx:id="cbClienteDestino"
+                          styleClass="combo-box"
+                          minWidth="240"
+                          HBox.hgrow="ALWAYS"/>
+
+                <Label text="Monedero destino:"/>
+                <ComboBox fx:id="cbMonederoDestino"
+                          styleClass="combo-box"
+                          minWidth="180"
+                          HBox.hgrow="ALWAYS"/>
+
+            </HBox>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+
+                <Label text="Monto:"/>
+                <TextField fx:id="tfMontoTerceros"
+                           styleClass="text-input"
+                           minWidth="130"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Enviar"
+                        onAction="#onTransferirATerceros"
+                        styleClass="btn-primary"/>
+
+                <Button text="Programar"
+                        onAction="#onTransferirATercerosProgramada"
+                        styleClass="btn-secondary"/>
+
+            </HBox>
+        </VBox>
+
+        <VBox spacing="10" styleClass="card">
+            <Label text="Fecha / Frecuencia de programación" styleClass="section-label"/>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Fecha:"/>
+                <DatePicker fx:id="dpFechaProg"
+                            styleClass="date-picker"
+                            minWidth="200"
+                            HBox.hgrow="ALWAYS"/>
+
+                <Label text="Frecuencia:"/>
+                <ComboBox fx:id="cbFrecuenciaProg"
+                          styleClass="combo-box"
+                          minWidth="200"
+                          HBox.hgrow="ALWAYS"/>
+            </HBox>
+        </VBox>
+
+        <Separator/>
+
+        <Label text="Historial de transacciones" styleClass="section-label"/>
+
+        <ListView fx:id="lvHistorial"
+                  styleClass="list-view"
+                  prefHeight="220"
+                  minHeight="200"
+                  VBox.vgrow="ALWAYS"/>
+
+    </VBox>
+
+</StackPane>
